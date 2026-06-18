@@ -1,0 +1,276 @@
+/* Property Details Page Styling */
+
+.property-details-container {
+  background: #fff;
+  padding: 0;
+}
+
+.image-gallery {
+  background: #f8f9fa;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.main-image {
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  background: #e9ecef;
+}
+
+.main-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.main-image img:hover {
+  transform: scale(1.05);
+}
+
+.thumbnail-gallery {
+  padding: 12px;
+  background: #f8f9fa;
+}
+
+.thumbnail {
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+}
+
+.thumbnail:hover {
+  opacity: 0.8;
+  transform: scale(1.05);
+}
+
+.thumbnail.active {
+  border: 3px solid #007bff !important;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.3);
+}
+
+/* Quick Info Card */
+.property-quick-info {
+  border: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  position: sticky;
+  top: 20px;
+}
+
+.property-info-item {
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.property-info-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.property-info-item label {
+  display: block;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.property-info-item p {
+  font-size: 1.1rem;
+  color: #111827;
+  margin: 0;
+}
+
+/* Owner Contact Card */
+.owner-contact-card {
+  border: 0;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #ffffff 100%);
+  border-left: 4px solid #007bff;
+}
+
+.owner-contact-card .card-body {
+  padding: 1.5rem;
+}
+
+.owner-contact-card .card-title {
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 1.5rem;
+  font-size: 1.2rem;
+}
+
+.owner-info {
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
+  border-left: 3px solid #007bff;
+}
+
+.owner-info label {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #6c757d;
+}
+
+.owner-info p {
+  font-size: 1rem;
+  color: #111827;
+  margin: 0;
+  font-weight: 500;
+}
+
+.owner-info a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.owner-info a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+/* Book Button */
+.btn-primary {
+  background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+  border: 0;
+  font-weight: 600;
+  padding: 12px 20px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-size: 1.1rem;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #0056b3 0%, #003d82 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 86, 179, 0.3);
+}
+
+/* Card Styling */
+.card {
+  border: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  margin-bottom: 2rem;
+}
+
+.card-title {
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.card-text {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #495057;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .main-image {
+    height: 350px;
+  }
+
+  .property-quick-info {
+    position: static;
+    margin-top: 1.5rem;
+  }
+
+  .thumbnail-gallery {
+    flex-wrap: nowrap;
+  }
+
+  .property-info-item p {
+    font-size: 1rem;
+  }
+
+  .owner-contact-card {
+    margin-top: 1.5rem;
+  }
+}
+
+/* Dark Theme Support */
+.theme-dark .property-details-container {
+  background: #0f1724;
+}
+
+.theme-dark .image-gallery {
+  background: #1a2332;
+}
+
+.theme-dark .main-image {
+  background: #162033;
+}
+
+.theme-dark .thumbnail-gallery {
+  background: #1a2332;
+}
+
+.theme-dark .property-quick-info,
+.theme-dark .owner-contact-card {
+  background: #1a2332;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.theme-dark .owner-contact-card {
+  background: linear-gradient(135deg, #1a2332 0%, #152030 100%);
+}
+
+.theme-dark .property-info-item {
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+.theme-dark .property-info-item label {
+  color: #9ca3af;
+}
+
+.theme-dark .property-info-item p {
+  color: #e6eef6;
+}
+
+.theme-dark .card {
+  background: #1a2332;
+  color: #e6eef6;
+}
+
+.theme-dark .card-title {
+  color: #e6eef6;
+}
+
+.theme-dark .card-text {
+  color: #b8c5d6;
+}
+
+.theme-dark .owner-info {
+  background: rgba(30, 41, 59, 0.8);
+  border-left-color: #60a5fa;
+}
+
+.theme-dark .owner-info label {
+  color: #9ca3af;
+}
+
+.theme-dark .owner-info p {
+  color: #e6eef6;
+}
+
+.theme-dark .owner-info a {
+  color: #60a5fa;
+}
+
+.theme-dark .owner-info a:hover {
+  color: #93c5fd;
+}

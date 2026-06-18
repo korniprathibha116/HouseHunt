@@ -1,0 +1,314 @@
+/* Checkout Modal Overlay & Container */
+.checkout-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1050;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.checkout-modal-container {
+  background: var(--card-bg, #ffffff);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  width: 90%;
+  max-width: 800px;
+  height: 600px;
+  overflow: hidden;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+  position: relative;
+  animation: slideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  color: inherit;
+}
+
+/* Close Button */
+.checkout-modal-container .close-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: transparent;
+  border: none;
+  font-size: 28px;
+  color: var(--muted, #6c757d);
+  cursor: pointer;
+  z-index: 1060;
+  transition: color 0.2s;
+}
+
+.checkout-modal-container .close-btn:hover {
+  color: #ef4444;
+}
+
+/* Sidebar Styles */
+.checkout-sidebar {
+  background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+  border-right: 1px solid rgba(0, 0, 0, 0.05);
+  height: 100%;
+}
+
+.theme-dark .checkout-sidebar {
+  background: linear-gradient(180deg, #0f172a 0%, #0b1220 100%);
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.checkout-sidebar .nav-pills .nav-link {
+  color: var(--muted, #6c757d);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  transition: all 0.25s ease;
+  font-weight: 500;
+}
+
+.checkout-sidebar .nav-pills .nav-link:hover {
+  background: rgba(13, 110, 253, 0.05);
+  color: var(--accent, #0d6efd);
+  transform: translateX(4px);
+}
+
+.checkout-sidebar .nav-pills .nav-link.active {
+  background: var(--accent, #0d6efd);
+  color: #ffffff !important;
+  box-shadow: 0 8px 16px rgba(13, 110, 253, 0.2);
+}
+
+.theme-dark .checkout-sidebar .nav-pills .nav-link.active {
+  box-shadow: 0 8px 16px rgba(14, 165, 160, 0.3);
+}
+
+/* Order Summary section in sidebar */
+.order-summary {
+  background: rgba(255, 255, 255, 0.5);
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.theme-dark .order-summary {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+/* Body and Wizard Panels */
+.checkout-body {
+  height: 100%;
+  overflow-y: auto;
+}
+
+/* Credit Card Preview Stylings */
+.credit-card-preview {
+  background: linear-gradient(135deg, #4f46e5 0%, #3b82f6 50%, #1d4ed8 100%);
+  color: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(59, 130, 246, 0.3);
+  overflow: hidden;
+  height: 180px;
+  display: flex;
+  flex-column: column;
+  justify-content: space-between;
+}
+
+.credit-card-preview::before {
+  content: '';
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 150px;
+  height: 150px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+}
+
+.card-chip {
+  width: 45px;
+  height: 35px;
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  border-radius: 6px;
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.card-chip::after {
+  content: '';
+  position: absolute;
+  top: 4px;
+  left: 6px;
+  right: 6px;
+  bottom: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+}
+
+.card-logo {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  font-weight: 800;
+  font-style: italic;
+  font-size: 22px;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.text-muted-card {
+  color: rgba(255, 255, 255, 0.6) !important;
+  font-size: 9px;
+  letter-spacing: 0.5px;
+}
+
+/* Bank Grid layout for Net Banking selection */
+.bank-select-btn {
+  background: var(--card-bg, #ffffff);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  color: inherit;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.theme-dark .bank-select-btn {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.bank-select-btn:hover {
+  border-color: var(--accent, #0d6efd);
+  background: rgba(13, 110, 253, 0.02);
+}
+
+.bank-select-btn.active {
+  border-color: var(--accent, #0d6efd);
+  background: rgba(13, 110, 253, 0.05);
+  box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);
+}
+
+/* Wallet Option Styles */
+.wallet-option-card {
+  background: var(--card-bg, #ffffff);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  color: inherit;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.theme-dark .wallet-option-card {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.wallet-option-card:hover {
+  background: rgba(13, 110, 253, 0.02);
+  border-color: var(--accent, #0d6efd);
+}
+
+.wallet-option-card.active {
+  border-color: var(--accent, #0d6efd);
+  background: rgba(13, 110, 253, 0.05);
+}
+
+/* Payment Loading overlay */
+.payment-loading-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.95);
+  z-index: 1070;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.theme-dark .payment-loading-overlay {
+  background: rgba(15, 23, 36, 0.96);
+}
+
+/* Success Receipt Stylings */
+.payment-success-screen {
+  animation: fadeIn 0.4s ease;
+}
+
+.receipt-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.theme-dark .receipt-card {
+  background: #0f172a;
+  border: 1px solid #1e293b;
+}
+
+/* Checkmark Animation */
+.success-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.checkmark {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  display: block;
+  stroke-width: 2;
+  stroke: #22c55e;
+  stroke-miterlimit: 10;
+  box-shadow: inset 0px 0px 0px #22c55e;
+  animation: fill .4s ease-in-out .4s forwards, scale .3s ease-in-out .9s both;
+  position: relative;
+  margin: 0 auto;
+}
+
+.checkmark__circle {
+  stroke-dasharray: 166;
+  stroke-dashoffset: 166;
+  stroke-width: 2;
+  stroke: #22c55e;
+  fill: none;
+  animation: stroke 0.6s cubic-bezier(0.65, 0, 0.45, 1) forwards;
+}
+
+.checkmark__check {
+  transform-origin: 50% 50%;
+  stroke-dasharray: 48;
+  stroke-dashoffset: 48;
+  animation: stroke 0.3s cubic-bezier(0.65, 0, 0.45, 1) 0.8s forwards;
+}
+
+@keyframes stroke {
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes fill {
+  100% {
+    box-shadow: inset 0px 0px 0px 30px #22c55e;
+  }
+}
+
+@keyframes scale {
+  0%, 100% {
+    transform: none;
+  }
+  50% {
+    transform: scale3d(1.1, 1.1, 1);
+  }
+}
+
+/* Common Keyframes */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
